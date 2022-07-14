@@ -2,7 +2,7 @@ Welcome to the Earth-Alliance-One wiki!
 
 Fundamentals of Earth Alliance One 
 
-**ATA coin **
+### ATA coin 
 
 It is the ultimate medium of exchange and reserve in the whole system.
 
